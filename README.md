@@ -10,7 +10,6 @@ Sistema web desenvolvido para gerenciar os serviços prestados pela **JM Inform�
 - [Arquitetura](#-arquitetura)
 - [Estrutura de Pastas](#-estrutura-de-pastas)
 - [Como Rodar o Projeto](#-como-rodar-o-projeto)
-- [Credenciais Padrão](#-credenciais-padrão)
 - [Regra de Negócio — Comissões](#-regra-de-negócio--comissões)
 - [Rotas da Aplicação](#-rotas-da-aplicação)
 - [Funcionalidades](#-funcionalidades)
@@ -142,21 +141,6 @@ http://localhost:8000
 ```
 
 Você será redirecionado automaticamente para a tela de login.
-
----
-
-## 🔑 Credenciais Padrão
-
-Um usuário administrador é criado automaticamente pelo `database.sql`:
-
-| Campo | Valor |
-|---|---|
-| **E-mail** | `admin@jm.com` |
-| **Senha** | `admin123` |
-
-> 💡 A senha é armazenada com hash `bcrypt` via `password_hash()`. Nunca é salva em texto puro.
-
-Para cadastrar novos usuários, utilize o link **"Cadastrar usuário"** na tela de login ou acesse `/register`.
 
 ---
 
