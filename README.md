@@ -87,7 +87,7 @@ jm-informatica/
 ### Passo 1 — Clonar / baixar o projeto
 
 ```bash
-git clone <url-do-repositorio> jm-informatica
+git clone https://github.com/EduLascala/teste-titan-software.git jm-informatica
 cd jm-informatica
 ```
 
